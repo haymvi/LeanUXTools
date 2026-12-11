@@ -26,32 +26,10 @@ These tools come from real problems I encounter while using my computers, includ
 - Give users control over their own computers.
 - Document what works, what doesn't, and why.
 
-## The first tool: [AudioManager](AudioManager/README.md)
-
-I wanted something simple: to control which devices play my audio without having to fight with the system every time.
-
-If I have two monitors, a TV, headphones or several speakers, why shouldn't I be able to simply select the ones I want to use?
-
-And if I move a window from one screen to another, why shouldn't its audio follow it automatically?
-
-That's where AudioManager started.
-
 ## Current status
 
 This is an active project. Some features are already working, others are still being developed and tested. There is no installable release yet.
 
 I prefer to publish something that actually works rather than promise a hundred features that don't.
-
-## Want to help?
-
-If you find these tools useful, that's already a good reason for this project to exist.
-
-If you find a bug, have an idea, know a better way to implement something, or simply want to help, you're welcome to participate.
-
-Open an issue or submit a pull request.
-
-I'm particularly interested in making these tools work on different hardware, Linux distributions and desktop environments without sacrificing their simplicity and efficiency.
-
-Good ideas are always welcome.
 
 Let's see how much we can do with less.
